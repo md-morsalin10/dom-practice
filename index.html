@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        h1{
+            color: aqua;
+        }
+        .big{
+            font-size: 3rem;
+        }
+        .italic{
+            font-style: italic;
+        }
+
+        .color{
+            color: tomato;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>This is heading tag with no banner</h1>
+    </header>
+
+    <main id="main-container">
+        <section>
+            <h1 id="food-title">My Favorite Foods</h1>
+
+            <ul>
+                <li>Biriyani</li>
+                <li class="player-item">Pizza</li>
+                <li class="food-list">Berger</li>
+                <li class="food-list">Ice-cream</li>
+                <li class="food-list">Potato</li>
+            </ul>
+        </section>
+        <section id="player-container">
+            <h1 id="player-title">Favorite player List</h1>
+            <ul id="world-class-player">
+                <li class="player-item">Messi</li>
+                <li class="player-item">Di Maria</li>
+                <li class="player-item">Neymar</li>
+                <li class="player-item">Shakib al Hasan</li>
+            </ul>
+        </section>
+
+        <section id="book-container">
+            <h1>My books</h1>
+            <ul>
+                <li>Math</li>
+                <li>Math</li>
+                <li>Math</li>
+                <li>Math</li>
+                <li>Math</li>
+                <li>Math</li>
+            </ul>
+        </section>
+    </main>
+    <script>
+        const foodTitle = document.getElementById('food-title');
+        // console.log(foodTitle)
+        // foodTitle.classList.add("color")
+        foodTitle.setAttribute('title', 'title js')
+        foodTitle.getAttribute('title')
+
+    </script>
+    <script src="script.js"></script>
+    <script src="another.js"></script>
+    <script src="append.js"></script>
+</body>
+</html>
